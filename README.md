@@ -1,4 +1,4 @@
-# DWM final
+# Retail Sales Analysis
 
 Simple analytics + forecasting + ML demo project (Node.js backend, PostgreSQL, Python ML, static frontend).
 
